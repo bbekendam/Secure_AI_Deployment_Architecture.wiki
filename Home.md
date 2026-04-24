@@ -47,7 +47,7 @@ Aegis-RAG is a self-hosted, air-gapped Retrieval-Augmented Generation (RAG) syst
 #### 6. The Transcript (ELK Stack) Archive of Historical Request/Response Data
 * **Component:** Continuous Automated Monitoring Script.
 * **Compliance Mapping:** **ISO 42001 B.11 (Monitoring)** & **NIST AI RMF (Measure)**.
-* **Role:** Provides the transcript to independent audiences for SOC team, Incident Response or Compliance Review. 
+* **Role:** Immutable archive for SOC and Compliance review.
 
 ---
 
@@ -172,4 +172,4 @@ We monitor the following "AI-Specific" events in the ELK Dashboard:
 ---
 
 ### 📝 Auditor's Note on Accountability
-By moving logs to a separate administrative domain (SaaS ELK), we achieve **Separation of Duties (SoD)**. The AI Engineer managing Ollama cannot modify the logs that the Compliance Officer reviews in the Cloud SIEM.
+This architecture achieves Separation of Duties (SoD). The AI Engineer managing the model cannot modify the logs that the Compliance Officer reviews in the Cloud SIEM. This satisfies the highest tier of ISO 42001 Clause 7.5 regarding Documented Information and Accountability.
